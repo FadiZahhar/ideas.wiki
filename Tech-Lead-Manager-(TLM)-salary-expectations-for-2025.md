@@ -11,6 +11,18 @@ Region | Annual Salary (USD) | Monthly Equivalent | Notes
 🌍 Remote/Global Avg | $100,000 – $160,000 | $8,300 – $13,300 | Depends on company maturity and region
 
 
+<h2 data-pm-slice="1 2 []"><span>🌍 </span><span><strong>Middle East (TLM Salary Expectations)</strong></span></h2>
+Country | Monthly Salary (USD)
+-- | --
+🇦🇪 UAE (Dubai) | $6,000 – $12,000+
+🇸🇦 Saudi Arabia | $6,500 – $13,000+
+🇶🇦 Qatar | $5,500 – $10,000
+🇴🇲 Oman | $4,500 – $8,000
+🇪🇬 Egypt | $1,500 – $3,000
+🇯🇴 Jordan | $2,000 – $4,000
+
+<blockquote><p><span>Many GCC companies offer </span><span><strong>tax-free salaries + relocation packages + bonuses + housing</strong></span><span> for TLM roles.</span></p></blockquote>
+
 <blockquote>
 <p>Many GCC companies offer <strong>tax-free salaries + relocation packages + bonuses + housing</strong> for TLM roles.</p>
 </blockquote>
